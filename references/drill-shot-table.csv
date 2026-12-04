@@ -1,0 +1,18 @@
+time,frame,beat,status,rpm,text,mechanism
+0:00,frame-0000.png,Title,REAL SPEED,15360,HOW DOES A DRILL WORK?,Whole drill
+0:01,frame-0001.png,Teaser,4x SLOWER,3840,"15,360 RPM: FASTER THAN F1",Bit and screw
+0:03,frame-0002.png,Contact,4x SLOWER,3840,TOO FAST TO SEE,White-hot contact
+0:05,frame-0003.png,Beat 1,1024x SLOW,15,WHAT SPINS IT?,Motor
+0:07,frame-0004.png,Beat 1 detail,256x SLOWER,60,COILS PULL A MAGNET,Coils and magnets
+0:08,frame-0005.png,Beat 2,128x SLOWER,120,WHY GEARS?,Planetary stage
+0:10,frame-0006.png,Beat 2 detail,128x SLOWER,120,PLANETS,Planet gears
+0:12,frame-0007.png,Beat 2 payoff,64x SLOWER,240,16x STRONGER,Ring gear
+0:13,frame-0008.png,Beat 3,32x SLOWER,480,WHY THE NUMBERS?,Clutch
+0:15,frame-0009.png,Beat 3 detail,32x SLOWER,480,TIGHTER SPRING = MORE FORCE,Spring
+0:16,frame-0010.png,Beat 4,16x SLOWER,960,WHAT HOLDS THE BIT?,Chuck jaws
+0:18,frame-0011.png,Assembly,8x SLOWER,1920,ALL TOGETHER,Exploded drivetrain
+0:20,frame-0012.png,Cutaway,8x SLOWER,1920,,Whole drill cutaway
+0:21,frame-0013.png,Beat 5,4x SLOWER,3840,WHAT POWERS IT?,"Trigger, chip, cells"
+0:23,frame-0014.png,Slip,4x SLOWER,3840,TOO TIGHT? IT SLIPS,Clutch slip
+0:26,frame-0015.png,Payoff,REAL SPEED,15360,256 TURNS A SECOND,Bit and screw
+0:28,frame-0016.png,Loop,REAL SPEED,15360,HOW DOES A DRILL WORK?,Opening restored

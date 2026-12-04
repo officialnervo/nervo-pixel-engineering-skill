@@ -1,0 +1,18 @@
+index,timestamp,description,full_resolution_file,low_resolution_file
+0,00:00:00.000,Title card,extracted-frames/frame-0000.png,extracted-frames-180x320/frame-0000-180x320.png
+1,00:00:01.000,Opening drill context,extracted-frames/frame-0001.png,extracted-frames-180x320/frame-0001-180x320.png
+2,00:00:03.000,Too fast to see,extracted-frames/frame-0002.png,extracted-frames-180x320/frame-0002-180x320.png
+3,00:00:05.000,What spins it,extracted-frames/frame-0003.png,extracted-frames-180x320/frame-0003-180x320.png
+4,00:00:07.000,Motor coils and magnets,extracted-frames/frame-0004.png,extracted-frames-180x320/frame-0004-180x320.png
+5,00:00:08.000,Why gears,extracted-frames/frame-0005.png,extracted-frames-180x320/frame-0005-180x320.png
+6,00:00:10.000,Planet gears,extracted-frames/frame-0006.png,extracted-frames-180x320/frame-0006-180x320.png
+7,00:00:12.000,Ring gear and torque,extracted-frames/frame-0007.png,extracted-frames-180x320/frame-0007-180x320.png
+8,00:00:13.000,Why the numbers,extracted-frames/frame-0008.png,extracted-frames-180x320/frame-0008-180x320.png
+9,00:00:15.000,Spring force,extracted-frames/frame-0009.png,extracted-frames-180x320/frame-0009-180x320.png
+10,00:00:16.000,What holds the bit,extracted-frames/frame-0010.png,extracted-frames-180x320/frame-0010-180x320.png
+11,00:00:18.000,All together,extracted-frames/frame-0011.png,extracted-frames-180x320/frame-0011-180x320.png
+12,00:00:20.000,Whole drill cutaway,extracted-frames/frame-0012.png,extracted-frames-180x320/frame-0012-180x320.png
+13,00:00:21.000,What powers it,extracted-frames/frame-0013.png,extracted-frames-180x320/frame-0013-180x320.png
+14,00:00:23.000,Clutch slip,extracted-frames/frame-0014.png,extracted-frames-180x320/frame-0014-180x320.png
+15,00:00:26.000,Real-speed payoff,extracted-frames/frame-0015.png,extracted-frames-180x320/frame-0015-180x320.png
+16,00:00:27.966,Loop frame,extracted-frames/frame-0016.png,extracted-frames-180x320/frame-0016-180x320.png

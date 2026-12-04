@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nervo Pixel Engineering Engine</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #111633;
+    }
+    #stage {
+      position: relative;
+      width: 720px;
+      height: 1280px;
+      transform-origin: top left;
+      image-rendering: pixelated;
+    }
+    canvas {
+      position: absolute;
+      inset: 0;
+      width: 720px;
+      height: 1280px;
+      image-rendering: pixelated;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="scene" width="180" height="320"></canvas>
+    <canvas id="hud" width="180" height="320"></canvas>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

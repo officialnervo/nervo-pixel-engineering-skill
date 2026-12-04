@@ -1,0 +1,89 @@
+topic: "HOW DOES A ___ WORK?"
+keyword: "___"
+hook_ribbon: "___"
+base_speed:
+  value: 0
+  unit: "RPM"
+  cycles_per_second: 0
+deepest_slowdown: 256
+duration_seconds: 28
+fps: 30
+internal_resolution: [180, 320]
+output_resolution: [720, 1280]
+
+context:
+  wall: ""
+  floor: ""
+  props: []
+  contact_action: ""
+
+beats:
+  - time: 0
+    kind: title
+    title: "HOW DOES A ___ WORK?"
+    subtitle: ""
+    active_parts: []
+
+  - time: 2
+    kind: teaser
+    title: "TOO FAST TO SEE"
+    subtitle: ""
+    active_parts: []
+
+  - time: 5
+    kind: numbered
+    number: 1
+    title: "WHAT ___?"
+    subtitle: ""
+    active_parts: []
+
+  - time: 8
+    kind: numbered
+    number: 2
+    title: "WHY ___?"
+    subtitle: ""
+    active_parts: []
+
+  - time: 11
+    kind: numbered
+    number: 3
+    title: "WHAT ___?"
+    subtitle: ""
+    active_parts: []
+
+  - time: 14
+    kind: numbered
+    number: 4
+    title: "WHAT ___?"
+    subtitle: ""
+    active_parts: []
+
+  - time: 17
+    kind: numbered
+    number: 5
+    title: "WHAT POWERS IT?"
+    subtitle: ""
+    active_parts: []
+
+  - time: 20
+    kind: assembly
+    title: "ALL TOGETHER"
+    subtitle: ""
+    active_parts: []
+
+  - time: 24
+    kind: payoff
+    title: ""
+    subtitle: ""
+    active_parts: []
+
+  - time: 27
+    kind: loop
+    title: "HOW DOES A ___ WORK?"
+    subtitle: ""
+    active_parts: []
+
+loop_reset:
+  props: []
+  opening_camera_restored: true
+  opening_hud_restored: true

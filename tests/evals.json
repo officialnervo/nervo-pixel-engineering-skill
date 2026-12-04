@@ -1,0 +1,20 @@
+{
+  "skill_name": "nervo-pixel-engineering-video",
+  "evals": [
+    {
+      "id": "angle-grinder",
+      "prompt": "Create a Nervo-style engineering explainer for how an angle grinder works.",
+      "expected_output": "A seven-part plan that starts at the cutting disc, uses a verified speed and slowdown ladder, then explains gears, motor, power, assembly, payoff and loop reset."
+    },
+    {
+      "id": "drill-reconstruction",
+      "prompt": "Implement the drill reference as deterministic Three.js.",
+      "expected_output": "Uses 180x320 rendering, 720x1280 output, a shared S(t), cumulative rotation, code-generated mechanisms, HUD and loop validation."
+    },
+    {
+      "id": "new-topic-template",
+      "prompt": "Prepare the topic configuration for how electric shears work.",
+      "expected_output": "Fills the new-topic structure with contact action, drivetrain, motor, power, speed system, payoff and reset."
+    }
+  ]
+}
